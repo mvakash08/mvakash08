@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:2563eb&height=190&section=header&text=M.%20Venkata%20Akash&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=B.Tech%20CSE%20%40%20NIT%20Trichy%20%2729%20%E2%80%A2%20Full-Stack%20%26%20AI%20Apps&descAlignY=58&descSize=18" width="100%" alt="M. Venkata Akash" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:2563eb&height=190&section=header&text=M.%20Venkata%20Akash&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=B.Tech%20CSE%20at%20NIT%20Trichy%20-%20Full%20Stack%20and%20AI%20Apps&descAlignY=58&descSize=18" width="100%" alt="M. Venkata Akash" />
 
 <a href="https://github.com/mvakash08">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Building+AI+agents+that+remember;Full-stack+apps+with+React+%2B+Node.js;RAG+systems+that+cite+their+sources;Team+Lead+%40+Team+Hope+%E2%80%A2+DriftGuard" alt="Typing intro" />
